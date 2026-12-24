@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>仙踪林大豆行情网金属_大豆金属联动行情_金属期货与豆粕价格</title>
+<meta name="description" content="仙踪林大豆行情网金属频道，专注大豆与金属市场联动行情，提供豆粕、铜铝锌等金属期货价格、库存与宏观资讯解析，助你把握产业趋势。">
+<meta name="keywords" content="仙踪林大豆行情网金属,大豆金属行情,金属期货价格,豆粕价格,大宗商品联动">
+<link rel="canonical" href="https://www.xianzonglin-metal.example/">
+<meta property="og:title" content="仙踪林大豆行情网金属_大豆金属联动行情_金属期货与豆粕价格">
+<meta property="og:description" content="仙踪林大豆行情网金属频道，解读大豆与金属市场的联动逻辑、价格走势与产业动态。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "仙踪林大豆行情网金属",
+  "url": "https://www.xianzonglin-metal.example/",
+  "inLanguage": "zh-CN",
+  "description": "仙踪林大豆行情网金属频道，提供大豆与金属大宗商品的联动行情、库存与宏观资讯。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "仙踪林行情研究",
+    "logo": "https://www.xianzonglin-metal.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f6f5c;
+  --brand-dark:#0a4f42;
+  --brand-light:#2aa48b;
+  --accent:#c8842a;
+  --ink:#1e2a28;
+  --muted:#5b6b68;
+  --line:#dfe8e5;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(15,111,92,.10);
+  }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.5vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(15,111,92,.35);
+}
+.nav toggle{display:none}
+.menu{display:flex;align-items:center;gap:.3rem;list-style:none}
+.menu a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.menu a:hover,.menu a:focus-visible{background:#e8f3f0;color:var(--brand-dark)}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:10px;
+  border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);transition:transform .25s,opacity .25s}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f6f5c 0%,#0a4f42 55%,#123f38 100%);
+  color:#fff;padding:clamp(3rem,7vw,5.5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 85% 15%,rgba(200,132,42,.35),transparent 45%),
+    radial-gradient(circle at 10% 90%,rgba(42,164,139,.45),transparent 50%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;letter-spacing:.01em;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:#ffd27a}
+.hero p.lead{color:#d7ece7;max-width:36rem;margin-bottom:1.7rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:#ffd27a;color:#123f38;box-shadow:0 6px 18px rgba(255,210,122,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,210,122,.45)}
+.btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px solid rgba(255,255,255,.2);padding-top:1.2rem}
+.stat b{display:block;font-size:1.35rem;color:#ffd27a;line-height:1.2}
+.stat span{font-size:.82rem;color:#c7e0da}
+.hero-card{
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;font-weight:700;margin-bottom:.9rem;color:#fff}
+.ticker{list-style:none;display:grid;gap:.65rem}
+.ticker li{display:flex;justify-content:space-between;align-items:center;font-size:.9rem;padding:.55rem .7rem;background:rgba(0,0,0,.15);border-radius:10px}
+.ticker .up{color:#7ff0c8}
+.ticker .down{color:#ff9c8a}
+
+/* Sections */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:#e4f2ee;padding:.3rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.35;margin-bottom:.7rem;color:var(--brand-dark)}
+.section-head p{color:var(--muted)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfded6}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;color:var(--brand-dark);
+  background:#e4f2ee;padding:.18rem .6rem;border-radius:999px;
+}
+.card h3{font-size:1.05rem;line-height:1.45;color:var(--ink)}
+.card p{font-size:.9rem;color:var(--muted)}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted)}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;color:var(--muted);
+  padding:.25rem .55rem;border-radius:999px;transition:background .2s,color .2s;
+}
+.like-btn:hover{background:#fdeee1;color:var(--accent)}
+.like-btn.active{color:#d2542a;background:#fbe7dd}
+.fav-btn:hover{background:#e4f2ee;color:var(--brand)}
+.fav-btn.active{color:var(--brand);background:#d8efe9;font-weight:700}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.86rem;color:var(--muted);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem;margin-left:auto;min-width:min(260px,100%)}
+.search-box input{border:none;outline:none;flex:1;font-size:.9rem;background:transparent;color:var(--ink);min-width:0}
+.search-box button{background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.82rem;font-weight:600}
+.search-box button:hover{background:var(--brand-dark)}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* Analysis split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-media img{width:100%;height:100%;object-fit:cover}
+.insight-list{list-style:none;display:grid;gap:.9rem;margin-top:1.2rem}
+.insight-list li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-light);border-radius:10px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted)}
+.insight-list b{color:var(--brand-dark)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.15rem;text-align:left;font-weight:600;font-size:.98rem;color:var(--brand-dark)}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--brand-light);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.92rem}
+.faq-a p{padding:0 1.15rem 1.1rem}
+
+/* Subscribe */
+.cta{
+  background:linear-gradient(135deg,#0f6f5c,#0a4f42);
+  border-radius:22px;padding:clamp(1.8rem,4vw,3rem);color:#fff;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe6e0}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1;min-width:180px;padding:.8rem 1rem;border-radius:999px;border:none;
+  outline:none;font-size:.92rem;background:rgba(255,255,255,.95);color:var(--ink);
+}
+.subscribe .btn-primary{flex-shrink:0}
+.msg{font-size:.85rem;color:#ffd27a;min-height:1.2em;margin-top:.5rem}
+
+/* Footer */
+.site-footer{background:#12302a;color:#b9d3cd;padding:2.6rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a:hover{color:#ffd27a}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 6px 18px rgba(15,111,92,.4);opacity:0;visibility:hidden;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(-4px)}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translateX(-50%) translateY(20px);
+  background:#123f38;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .menu{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;gap:.2rem;
+    display:none;box-shadow:0 12px 26px rgba(15,111,92,.12);
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.75rem .9rem;border-radius:10px}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="仙踪林大豆行情网金属首页">
+      <span class="logo-mark" aria-hidden="true">仙</span>
+      <span>仙踪林大豆行情网金属</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="mainMenu">
+        <li><a href="#markets">联动行情</a></li>
+        <li><a href="#insights">深度观察</a></li>
+        <li><a href="#insights">品类索引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">行情订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>仙踪林大豆行情网金属：读懂<em>大豆与金属</em>的联动行情</h1>
+        <p class="lead">从豆粕压榨利润到铜铝锌库存周期，仙踪林大豆行情网金属把农产品与工业金属放在同一张价格坐标里，为贸易商、加工厂与产业研究员提供可持续追踪的行情视角。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#markets">查看今日行情卡</a>
+          <a class="btn btn-ghost" href="#insights">阅读深度观察</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12 类</b><span>覆盖品种</span></div>
+          <div class="stat"><b>7×24</b><span>资讯滚动更新</span></div>
+          <div class="stat"><b>38 城</b><span>现货报价采集</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日联动行情快照">
+        <h2>今日联动行情快照</h2>
+        <ul class="ticker">
+          <li><span>豆粕主力</span><span class="up">3,286 元/吨 ▲0.84%</span></li>
+          <li><span>进口大豆到港</span><span class="down">4,120 元/吨 ▼0.21%</span></li>
+          <li><span>沪铜主力</span><span class="up">76,850 元/吨 ▲1.12%</span></li>
+          <li><span>沪铝主力</span><span class="down">20,340 元/吨 ▼0.36%</span></li>
+          <li><span>锌锭现货</span><span class="up">24,270 元/吨 ▲0.58%</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="markets">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行情看板</span>
+        <h2>大豆与金属联动行情卡</h2>
+        <p>仙踪林大豆行情网金属按品类整理了当前市场关注度较高的异动线索，可按关键词筛选，快速定位你关心的品种。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="soy">大豆豆粕</button>
+        <button class="chip" data-filter="copper">铜</button>
+        <button class="chip" data-filter="aluminum">铝</button>
+        <button class="chip" data-filter="zinc">锌</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索品种、地区或主题" aria-label="搜索行情卡">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="soy" data-text="豆粕 压榨 利润 大豆 港口 库存">
+          <img src="https://images.unsplash.com/photo-1595841696677-6489ff3f8cd1?auto=format&fit=crop&w=800&q=70" alt="港口堆场中的进口大豆与豆粕加工场景">
+          <div class="card-body">
+            <span class="tag">大豆豆粕</span>
+            <h3>压榨利润修复，豆粕现货成交回暖</h3>
+            <p>华东油厂开机率环比回升，豆粕基差走强，饲料厂补库节奏成为短期关键变量。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like>♥ <span class="like-num">128</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="copper" data-text="铜 精炼 库存 电网 需求">
+          <img src="https://images.unsplash.com/photo-1618044733300-9472054094ee?auto=format&fit=crop&w=800&q=70" alt="铜线材与电解铜库存堆放实拍">
+          <div class="card-body">
+            <span class="tag">铜</span>
+            <h3>电解铜社库连续三周去化</h3>
+            <p>电网订单集中交货带动精铜消费，精废价差收窄，再生铜冶炼开工小幅受限。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like>♥ <span class="like-num">96</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="aluminum" data-text="铝 氧化铝 电解铝 库存 成本">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="铝型材生产线与铝锭包装作业">
+          <div class="card-body">
+            <span class="tag">铝</span>
+            <h3>氧化铝成本下移压制铝价弹性</h3>
+            <p>云南与山东电解铝运行产能稳定，下游铝型材排产环比走弱，短期震荡格局延续。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like>♥ <span class="like-num">74</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="zinc" data-text="锌 锌锭 镀锌 库存 地产">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=70" alt="镀锌钢板与锌锭仓储堆放场景">
+          <div class="card-body">
+            <span class="tag">锌</span>
+            <h3>镀锌板订单回暖，锌锭现货升水扩大</h3>
+            <p>基建项目集中开工预期改善，贸易商出货积极，华南地区现货升水明显走阔。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like>♥ <span class="like-num">63</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="soy" data-text="大豆 南美 进口 关税 船期">
+          <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=800&q=70" alt="南美大豆装船出口的装卸码头">
+          <div class="card-body">
+            <span class="tag">大豆豆粕</span>
+            <h3>南美船期集中到港，榨利预期改善</h3>
+            <p>巴西新作丰产预期与物流成本回落共同作用，进口大豆完税成本小幅下探。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like>♥ <span class="like-num">102</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="copper" data-text="铜 宏观 汇率 美元 金属">
+          <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=800&q=70" alt="金属期货行情图表与交易屏幕">
+          <div class="card-body">
+            <span class="tag">铜</span>
+            <h3>美元走弱背景下金属板块估值抬升</h3>
+            <p>宏观流动性预期改善，工业金属普遍获得支撑，但高库存品种上行弹性有限。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like>♥ <span class="like-num">88</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的行情卡，试试“大豆”“铜”或“库存”等关键词。</p>
+    </div>
+  </section>
+
+  <section id="insights">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">深度观察</span>
+        <h2>为什么大豆行情需要同时看金属？</h2>
+        <p>仙踪林大豆行情网金属认为，大豆与金属的联系并非巧合，而是共同嵌入了一条宏观与物流的传导链。</p>
+      </div>
+
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1566842600175-97dca3c5ad01?auto=format&fit=crop&w=900&q=70" alt="集装箱码头上的大豆与金属货物运输场景">
+        </div>
+        <div>
+          <h3>同一条链上的成本共振</h3>
+          <p>大豆与铜铝锌都属于大宗商品，对美元汇率、海运运价、能源成本高度敏感。当航运受阻或燃料价格上行时，进口大豆到港成本与金属跨境运输成本往往同步抬升。仙踪林大豆行情网金属把两类价格并列观察，目的是让读者在单品种波动之外，看见更完整的成本侧变化。</p>
+          <ul class="insight-list">
+            <li><b>物流传导：</b>运价指数变化会先于现货报价体现在远月合约上。</li>
+            <li><b>货币传导：</b>美元强弱同时影响进口大豆与以外盘计价的金属价格。</li>
+            <li><b>需求传导：</b>制造业开工与饲料消费共同反映内需节奏。</li>
+            <li><b>库存传导：</b>港口豆粕库存与金属社会库存的同步性值得持续跟踪。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品类索引</span>
+        <h2>仙踪林大豆行情网金属的追踪框架</h2>
+        <p>以品种为单位建立持续记录，把价格、库存、成本与下游开工放在同一张表里，减少短期噪音干扰。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=800&q=70" alt="农田中成熟的大豆植株与结荚特写">
+          <div class="card-body">
+            <span class="tag">大豆豆粕</span>
+            <h3>从田间到压榨厂</h3>
+            <p>关注种植面积、天气窗口、收获进度与压榨开机率四个节点，串起大豆到豆粕的价格链条，帮助产业客户判断采购节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=70" alt="工业金属加工车间中的铜铝材料">
+          <div class="card-body">
+            <span class="tag">工业金属</span>
+            <h3>从矿山到终端制造</h3>
+            <p>跟踪矿山供应扰动、冶炼检修、社会库存与下游开工，结合电网、地产与新能源需求，形成对铜铝锌的中期判断。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于大豆与金属联动的几个疑问</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">大豆行情为什么会和金属行情一起看？</button>
+          <div class="faq-a"><p>两者都受美元汇率、海运成本与宏观需求预期影响。把大豆与铜铝锌放在一起观察，可以更早发现成本端的共同变化，避免只用单一品种视角做判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">仙踪林大豆行情网金属的行情卡多久更新一次？</button>
+          <div class="faq-a"><p>价格快照在每个交易时段滚动更新，产业资讯与深度观察按周整理，库存与开工数据随公开统计周期同步更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">豆粕价格波动会直接影响金属市场吗？</button>
+          <div class="faq-a"><p>不会形成简单的一对一关系，但在航运、能源与宏观资金层面存在共振。我们更看重的是同向成本变化与需求节奏的相互印证。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何订阅重点品种的行情提醒？</button>
+          <div class="faq-a"><p>在页面下方填写常用邮箱即可订阅每周行情摘要，内容覆盖大豆豆粕与铜铝锌重点异动。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅仙踪林大豆行情网金属周报</h2>
+          <p>每周一封，聚焦大豆与金属的联动线索：价格异动、库存变化与成本传导，可直接转发给团队讨论。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="订阅邮箱">
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="msg" id="subMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>仙踪林大豆行情网金属</h3>
+        <p style="font-size:.88rem">聚焦大豆与金属大宗商品的联动行情研究，服务产业客户与市场研究者。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#markets">大豆豆粕行情卡</a></li>
+          <li><a href="#insights">大豆与金属联动观察</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#subscribe">行情周报订阅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>免责声明</h3>
+        <ul>
+          <li>页面行情为示例数据，仅供参考。</li>
+          <li>不构成任何投资或交易建议。</li>
+          <li>市场有风险，决策需谨慎。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 仙踪林大豆行情网金属 · 产业行情研究</span>
+      <span>大豆金属联动行情 · 金属期货价格 · 豆粕现货动态</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toggle=document.getElementById('navToggle');
+  var menu=document.getElementById('mainMenu');
+  toggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    toggle.classList.toggle('open',open);
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      menu.classList.remove('open');toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var okCat=currentFilter==='all'||c.dataset.cat===currentFilter;
+      var okKw=!kw||(c.dataset.text+' '+c.textContent).toLowerCase().indexOf(kw)>-1;
+      var show=okCat&&okKw;
+      c.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active')});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.like-num');
+      var n=parseInt(num.textContent,10);
+      if(btn.classList.toggle('active')){num.textContent=n+1;}
+      else{num.textContent=n-1;}
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏，方便稍后查看':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent='请填写有效的邮箱地址后再订阅。';
+      return;
+    }
+    subMsg.textContent='订阅成功，最新一期大豆与金属周报将发送至 '+v;
+    subEmail.value='';
+    showToast('订阅成功');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
